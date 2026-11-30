@@ -1,0 +1,28 @@
+
+# Environment variables and API keys
+.env
+.env.*
+
+# Allow the example configuration
+!.env.example
+
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyc
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+app_backup.py
+app_backup.py
+templates/index_backup.html
