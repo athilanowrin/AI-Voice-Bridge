@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="assets/ai-voice-bridge-banner.png" alt="AI Voice Bridge Banner" width="100%">
+</p>
 # AI Voice Bridge
 
 ### Breaking Language Barriers, Empowering Human Conversations.

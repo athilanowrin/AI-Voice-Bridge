@@ -11,3 +11,4 @@ services:
       GEMINI_MODEL: ${GEMINI_MODEL:-gemini-2.5-flash}
       GROQ_MODEL: ${GROQ_MODEL:-whisper-large-v3}
     restart: unless-stopped
+c:\Users\sheri\Downloads\AI Voice Bridge_ Multilingual Support.png
