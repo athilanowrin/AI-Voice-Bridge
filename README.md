@@ -1,15 +1,26 @@
+# 🌉 AI Voice Bridge
+
 <p align="center">
   <img src="assets/ai-voice-bridge-banner.png" alt="AI Voice Bridge Banner" width="100%">
 </p>
-# AI Voice Bridge
 
-### Breaking Language Barriers, Empowering Human Conversations.
+<p align="center">
+  **Breaking Language Barriers, Empowering Human Conversations.**
+</p>
 
-AI Voice Bridge is a multilingual AI-powered customer support assistant designed to help employees communicate with customers across language barriers.
+<p align="center">
+  An AI-powered multilingual customer support assistant that helps employees communicate confidently across language barriers.
+</p>
 
-The application supports two-way communication between customers and employees using speech recognition, translation, AI-generated reply suggestions, and text-to-speech.
+---
 
-## Supported Languages
+## 🚀 Project Overview
+
+AI Voice Bridge is a two-way multilingual voice assistant designed to help customer support employees communicate with customers who speak different languages.
+
+It translates customer messages into the employee's preferred language and helps employees respond in English, while keeping the human employee in control of every conversation.
+
+## 🌍 Supported Languages
 
 - English
 - Malayalam
@@ -19,115 +30,108 @@ The application supports two-way communication between customers and employees u
 - Telugu
 - Bengali
 
-## Key Features
+## ✨ Key Features
 
-- Two-way multilingual communication
-- Customer and employee language selection
-- Speech-to-text transcription
-- Translation between supported languages
-- AI-generated customer support reply suggestions
-- Editable reply suggestions
-- Text-to-speech playback
-- Business-specific support suggestions
-- Browser-based speech recognition where supported
+- **Two-Way Communication:** Supports communication between customers and employees.
+- **Speech-to-Text:** Converts spoken messages into text.
+- **Multilingual Translation:** Helps users understand messages in their preferred language.
+- **AI Reply Suggestions:** Provides suggested customer-support responses.
+- **Text-to-Speech:** Converts translated text into speech.
+- **Human-in-the-Loop:** Employees can review, edit, approve, or reject suggested responses.
+- **English Learning Support:** Helps employees improve their English communication.
 
-## Technology Stack
+## 🛠️ Technology Stack
 
-- Python
-- Flask
-- Google Gemini API
-- Groq Whisper API
-- MyMemory Translation API
-- Google Text-to-Speech (gTTS)
-- HTML, CSS and JavaScript
-- Docker
+| Component | Technology |
+|---|---|
+| Backend | Python, Flask |
+| Frontend | HTML, CSS, JavaScript |
+| AI Suggestions | Google Gemini |
+| Speech-to-Text | Groq Whisper |
+| Translation | MyMemory |
+| Text-to-Speech | Google Text-to-Speech (gTTS) |
+| Containerization | Docker, Docker Compose |
 
-## Project Structure
+## 🏗️ Project Structure
 
 ```text
 AI-Voice-Bridge/
 │
+├── assets/
+│   └── ai-voice-bridge-banner.png
+│
+├── templates/
+│   └── index.html
+│
 ├── app.py
-├── app_backup.py
 ├── requirements.txt
 ├── Dockerfile
 ├── docker-compose.yml
 ├── .env.example
 ├── .gitignore
-│
-└── templates/
-    └── index.html
+├── .dockerignore
+└── README.md
 ```
 
-## Prerequisites
+## ⚙️ Installation and Setup
 
-- Python 3.11 or later
-- Docker Desktop (for Docker setup)
-- Gemini API key
-- Groq API key
-
-## Local Installation
-
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/athilanowrin/AI-Voice-Bridge.git
 cd AI-Voice-Bridge
 ```
 
-### 2. Create a virtual environment
+### 2. Create a Virtual Environment
 
 ```bash
 python -m venv venv
 ```
 
-### 3. Activate the environment
-
-Windows PowerShell:
+Activate it on Windows:
 
 ```powershell
-.\venv\Scripts\Activate.ps1
+venv\Scripts\activate
 ```
 
-### 4. Install dependencies
+### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 5. Configure environment variables
+### 4. Configure Environment Variables
 
-Copy `.env.example` and rename the copy to `.env`.
+Create a `.env` file in the project root using `.env.example` as a reference.
 
-Add your API keys to `.env`:
+Add your own API credentials:
 
-```dotenv
+```env
 GEMINI_API_KEY=your_gemini_api_key
 GROQ_API_KEY=your_groq_api_key
-
 GEMINI_MODEL=gemini-2.5-flash
 GROQ_MODEL=whisper-large-v3
 ```
 
-Never upload your `.env` file or share your API keys publicly.
+**Security:** Never upload your `.env` file or API keys to GitHub.
 
-### 6. Run the application
+### 5. Run the Application
 
 ```bash
 python app.py
 ```
 
-Open the application:
+Open your browser:
 
-http://127.0.0.1:5000
+```text
+http://localhost:5000
+```
 
-## Docker Setup
+## 🐳 Run with Docker
 
 Make sure Docker Desktop is running.
 
-Configure your local `.env` file before starting the application.
-
-Build and start:
+Build and start the application:
 
 ```bash
 docker compose up --build
@@ -135,7 +139,9 @@ docker compose up --build
 
 Open:
 
+```text
 http://localhost:5000
+```
 
 Stop the container:
 
@@ -143,32 +149,34 @@ Stop the container:
 docker compose down
 ```
 
-## API Endpoints
+## 🎯 Target Users
 
-| Endpoint | Purpose |
-|---|---|
-| `/` | Main application |
-| `/api/status` | Application status |
-| `/api/languages` | Supported languages |
-| `/api/business-types` | Business categories |
-| `/api/transcribe` | Speech transcription |
-| `/api/translate` | Text translation |
-| `/api/speak` | Text-to-speech |
-| `/api/suggestions` | Customer support reply suggestions |
+- Customer support teams
+- BPO and call centre employees
+- Multilingual service teams
+- Small and medium-sized businesses
+- Employees who need language assistance during customer conversations
 
-## Security
+## 💡 Our Vision
 
-- API keys are stored in environment variables.
-- `.env` is excluded through `.gitignore`.
-- `.env.example` contains configuration placeholders only.
-- Do not commit API keys, passwords, or private credentials.
+We believe language should never be a barrier to providing excellent customer support.
 
-## Project Purpose
+AI Voice Bridge aims to make multilingual customer communication more accessible, inclusive, and effective while empowering employees with AI assistance.
 
-AI Voice Bridge aims to empower customer support employees to communicate confidently with customers in their preferred languages without requiring fluency in English.
+## 🔮 Future Improvements
 
-**The goal is to assist human employees, not replace them.**
+- More Indian and international languages
+- Improved live voice conversation support
+- Better accent recognition
+- Additional translation providers and fallback services
+- Integration with customer relationship management platforms
 
----
+## 👩‍💻 Author
 
-Built for the Scaler × Wispr Flow Hackathon.
+**Athila Nowrin**
+
+GitHub: [@athilanowrin](https://github.com/athilanowrin)
+
+## 📜 License
+
+This project is developed as a hackathon project. A formal open-source license has not yet been selected.
